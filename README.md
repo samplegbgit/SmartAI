@@ -1,0 +1,3 @@
+# SmartAI 
+
+Categorizes notes.
